@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>焱焱 | 企业AI落地先行者</title>
+    <!-- Tailwind CSS v3.0+ -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- 自定义Tailwind配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#60A5FA',
+                        dark: '#1F2937',
+                        light: '#F9FAFB',
+                    },
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            }
+            .glass-effect {
+                background: rgba(255, 255, 255, 0.7);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark min-h-screen">
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white font-bold">
+                    焱
+                </div>
+                <span class="text-lg font-medium">焱焱AI破局</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-primary transition-colors text-sm">关于我</a>
+                <a href="#projects" class="text-gray-600 hover:text-primary transition-colors text-sm">项目履历</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary transition-colors text-sm">联系方式</a>
+            </div>
+            <button class="md:hidden text-gray-600" id="menu-toggle">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+        <!-- 移动端菜单 -->
+        <div class="md:hidden hidden bg-white border-t border-gray-100" id="mobile-menu">
+            <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
+                <a href="#about" class="text-gray-600 hover:text-primary py-2 transition-colors text-sm">关于我</a>
+                <a href="#projects" class="text-gray-600 hover:text-primary py-2 transition-colors text-sm">项目履历</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary py-2 transition-colors text-sm">联系方式</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <header class="pt-32 pb-24 bg-gradient-to-b from-blue-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-3xl md:text-4xl font-bold mb-4">焱焱</h1>
+                <p class="text-gray-600 mb-6">企业AI落地先行者</p>
+                <p class="text-gray-500 mb-8">科班AI产品经理·企业AI落地转型推动者</p>
+                <div class="flex flex-wrap gap-4 mb-12">
+                    <span class="bg-blue-50 text-primary px-4 py-2 rounded-full text-sm">AI产品设计</span>
+                    <span class="bg-blue-50 text-primary px-4 py-2 rounded-full text-sm">企业转型</span>
+                    <span class="bg-blue-50 text-primary px-4 py-2 rounded-full text-sm">数据驱动</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl font-bold mb-8">关于我</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    焱焱，科班AI产品经理，企业AI落地转型推动者。专注于人工智能技术在企业场景的应用与落地，帮助企业实现数字化转型和智能化升级。
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    拥有丰富的AI产品设计和项目管理经验，擅长将复杂的技术概念转化为可落地的产品解决方案。致力于通过AI技术提升企业运营效率，创造商业价值。
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    我相信AI技术的力量，并且致力于将这种力量带给更多企业。通过深入理解业务需求，结合最新的AI技术，我帮助企业打造智能、高效、可持续的解决方案。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目履历 -->
+    <section id="projects" class="py-24 bg-gradient-to-b from-white to-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-16">项目履历</h2>
+            <div class="space-y-24">
+                <!-- 项目1 -->
+                <div class="flex flex-col md:flex-row gap-8 items-center">
+                    <div class="md:w-1/2">
+                        <div class="aspect-video overflow-hidden rounded-lg shadow-md">
+                            <img src="https://picsum.photos/1920/1080?random=2" alt="企业智能客服系统" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h3 class="text-xl font-semibold mb-4">企业智能客服系统</h3>
+                        <p class="text-gray-600 mb-4">基于NLP技术开发的智能客服系统，实现7x24小时自动回复，降低客服成本30%。</p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">NLP</span>
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">客服系统</span>
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2024年</span>
+                        </div>
+                        <a href="#" class="text-primary hover:underline text-sm">查看详情 →</a>
+                    </div>
+                </div>
+                
+                <!-- 项目2 -->
+                <div class="flex flex-col md:flex-row-reverse gap-8 items-center">
+                    <div class="md:w-1/2">
+                        <div class="aspect-video overflow-hidden rounded-lg shadow-md">
+                            <img src="https://picsum.photos/1920/1080?random=3" alt="智能数据分析平台" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h3 class="text-xl font-semibold mb-4">智能数据分析平台</h3>
+                        <p class="text-gray-600 mb-4">整合企业内部数据，通过机器学习算法提供预测分析，帮助企业做出数据驱动决策。</p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">机器学习</span>
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">数据分析</span>
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2023年</span>
+                        </div>
+                        <a href="#" class="text-primary hover:underline text-sm">查看详情 →</a>
+                    </div>
+                </div>
+                
+                <!-- 项目3 -->
+                <div class="flex flex-col md:flex-row gap-8 items-center">
+                    <div class="md:w-1/2">
+                        <div class="aspect-video overflow-hidden rounded-lg shadow-md">
+                            <img src="https://picsum.photos/1920/1080?random=4" alt="AI辅助营销系统" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h3 class="text-xl font-semibold mb-4">AI辅助营销系统</h3>
+                        <p class="text-gray-600 mb-4">基于用户行为分析，自动生成个性化营销内容，提升转化率25%。</p>
+                        <div class="flex flex-wrap gap-3 mb-6">
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">用户行为分析</span>
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">营销自动化</span>
+                            <span class="text-xs text-gray-500 bg-gray-100 px-3 py-1 rounded-full">2023年</span>
+                        </div>
+                        <a href="#" class="text-primary hover:underline text-sm">查看详情 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl font-bold mb-8">联系方式</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa fa-weixin text-primary"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">微信</p>
+                            <p class="font-medium">Lyyznt</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa fa-weibo text-primary"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">公众号</p>
+                            <p class="font-medium">焱焱AI破局</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fa fa-video-camera text-primary"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">视频号</p>
+                            <p class="font-medium">焱焱AI破局</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 p-8 bg-gradient-to-b from-blue-50 to-white rounded-lg border border-blue-100">
+                    <h3 class="text-lg font-semibold mb-4">与我合作</h3>
+                    <p class="text-gray-600 mb-6">如果您有AI相关的项目需求或合作意向，欢迎随时联系我，我们一起探讨如何通过AI技术为企业创造价值。</p>
+                    <a href="#" class="inline-block bg-primary text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-primary/90 transition-colors">
+                        立即联系
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-12 bg-gray-50 border-t border-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                        <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white font-bold">
+                            焱
+                        </div>
+                        <span class="text-lg font-medium">焱焱AI破局</span>
+                    </div>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-weixin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-weibo text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-github text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fa fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="text-center text-gray-500 text-sm">
+                    <p>&copy; 2026 焱焱AI破局. 保留所有权利.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 移动端菜单切换
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // 关闭移动端菜单
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
